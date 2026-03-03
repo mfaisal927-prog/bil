@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn & Grow - Fun Worksheets for Kids!</title>
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;800&family=Nunito:wght@400;700;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="logo">
+            <i class="fas fa-child"></i>
+            <span>Learn & Grow</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#subjects">Subjects</a></li>
+            <li><a href="#worksheets">Worksheets</a></li>
+            <li><a href="#about">For Teachers & Moms</a></li>
+        </ul>
+        <a href="#worksheets" class="btn btn-primary nav-btn">Shop Now</a>
+        <div class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1 class="animate-pop-in">Spark Joy in Learning! ✨</h1>
+            <p class="animate-fade-in delay-1">Discover vibrant, lovely, and engaging worksheets for Kindergarten &
+                Primary children. Perfect for homeschooling mothers and dedicated teachers.</p>
+            <div class="hero-buttons animate-fade-in delay-2">
+                <a href="#worksheets" class="btn btn-primary btn-large">Explore Worksheets <i
+                        class="fas fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn-secondary btn-large">Learn More</a>
+            </div>
+        </div>
+        <div class="hero-image animate-float">
+            <!-- Placeholder for Hero Image -->
+            <img src="placeholder_hero.png" alt="Happy Kids Learning">
+            <div class="floating-shape shape-1"></div>
+            <div class="floating-shape shape-2"></div>
+            <div class="floating-shape shape-3"></div>
+        </div>
+        <div class="wave-bottom">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,114.73,193.36,92.83,235.84,77.89,279.79,64.12,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+    </header>
+
+    <!-- Subjects Categories Section -->
+    <section id="subjects" class="subjects section-padding">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <h2>Explore by Subject 📚</h2>
+                <p>Everything your child needs to master early education</p>
+            </div>
+
+            <div class="subjects-grid">
+                <div class="subject-card subject-math reveal">
+                    <div class="icon-circle">
+                        <i class="fas fa-calculator"></i>
+                    </div>
+                    <h3>Math Magic</h3>
+                    <p>Numbers, counting, shapes & more!</p>
+                </div>
+
+                <div class="subject-card subject-language reveal delay-1">
+                    <div class="icon-circle">
+                        <i class="fas fa-font"></i>
+                    </div>
+                    <h3>Language Arts</h3>
+                    <p>Phonics, writing, and reading fun.</p>
+                </div>
+
+                <div class="subject-card subject-science reveal delay-2">
+                    <div class="icon-circle">
+                        <i class="fas fa-flask"></i>
+                    </div>
+                    <h3>Science Explorers</h3>
+                    <p>Animals, plants, and little experiments.</p>
+                </div>
+
+                <div class="subject-card subject-art reveal delay-3">
+                    <div class="icon-circle">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Creative Art</h3>
+                    <p>Coloring, tracing, and drawing.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Worksheets Section -->
+    <section id="worksheets" class="featured-worksheets section-padding bg-light">
+        <div class="container">
+            <div class="section-title text-center reveal">
+                <h2>Featured Worksheets ⭐</h2>
+                <p>Our most loved resources by educators and parents</p>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="filters text-center reveal delay-1">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="kindergarten">Kindergarten</button>
+                <button class="filter-btn" data-filter="primary">Primary</button>
+            </div>
+
+            <div class="worksheet-grid">
+                <!-- Worksheet 1 -->
+                <div class="worksheet-card reveal" data-category="kindergarten">
+                    <div class="card-image">
+                        <img src="English workshhet/1.jpeg" alt="Alphabet Worksheet">
+                        <div class="card-badge bg-language">Language</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Language Worksheet</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Kindergarten</p>
+                        <div class="price-row">
+                            <span class="price">$3.99</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 2 -->
+                <div class="worksheet-card reveal delay-1" data-category="primary">
+                    <div class="card-image">
+                        <img src="English workshhet/2.jpeg" alt="Math Worksheet">
+                        <div class="card-badge bg-math">Math</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Math Challenges</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Primary</p>
+                        <div class="price-row">
+                            <span class="price">$4.50</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 3 -->
+                <div class="worksheet-card reveal delay-2" data-category="kindergarten">
+                    <div class="card-image">
+                        <img src="English workshhet/3.jpeg" alt="Activities Worksheet">
+                        <div class="card-badge bg-art">Art</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Creative Activities</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Kindergarten</p>
+                        <div class="price-row">
+                            <span class="price">$2.99</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 4 -->
+                <div class="worksheet-card reveal delay-3" data-category="kindergarten">
+                    <div class="card-image">
+                        <img src="English workshhet/02336578-c061-45c0-ad50-6bc3a9ea53d6.jpeg" alt="Fun Worksheet">
+                        <div class="card-badge bg-science">Science</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Science Fun</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Kindergarten</p>
+                        <div class="price-row">
+                            <span class="price">$3.50</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 5 -->
+                <div class="worksheet-card reveal delay-1" data-category="primary">
+                    <div class="card-image">
+                        <img src="English workshhet/0345d7e2-ab29-4c2c-a259-a81c5bbe08d7.jpeg" alt="Math Worksheet 2">
+                        <div class="card-badge bg-math">Math</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Numbers Practice</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Primary</p>
+                        <div class="price-row">
+                            <span class="price">$4.99</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 6 -->
+                <div class="worksheet-card reveal delay-2" data-category="primary">
+                    <div class="card-image">
+                        <img src="English workshhet/0473b91d-4a1b-49e7-b571-617ea2eb42c0.jpeg"
+                            alt="Language Worksheet 2">
+                        <div class="card-badge bg-language">Language</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Reading Practice</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Primary</p>
+                        <div class="price-row">
+                            <span class="price">$3.99</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 7 -->
+                <div class="worksheet-card reveal delay-3" data-category="kindergarten">
+                    <div class="card-image">
+                        <img src="English workshhet/04ef38c0-d077-41ec-ad80-9f062393bf0c.jpeg" alt="Tracing Worksheet">
+                        <div class="card-badge bg-language">Language</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Tracing Practice</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Kindergarten</p>
+                        <div class="price-row">
+                            <span class="price">$2.99</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 8 -->
+                <div class="worksheet-card reveal delay-1" data-category="kindergarten">
+                    <div class="card-image">
+                        <img src="English workshhet/07d9020a-f1e2-4f23-b700-d0e718fe14b9.jpeg" alt="Colors Worksheet">
+                        <div class="card-badge bg-art">Art</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Colors and Shapes</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Kindergarten</p>
+                        <div class="price-row">
+                            <span class="price">$3.50</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 9 -->
+                <div class="worksheet-card reveal delay-2" data-category="primary">
+                    <div class="card-image">
+                        <img src="English workshhet/0b1ab1f3-adca-453b-9b7f-ad489e030660.jpeg" alt="Numbers Worksheet">
+                        <div class="card-badge bg-math">Math</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Addition Games</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Primary</p>
+                        <div class="price-row">
+                            <span class="price">$4.20</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 10 -->
+                <div class="worksheet-card reveal delay-3" data-category="primary">
+                    <div class="card-image">
+                        <img src="English workshhet/0d551e29-a16f-4f6c-9256-85cc6c65d1c9.jpeg" alt="Science Worksheet">
+                        <div class="card-badge bg-science">Science</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Nature Explorers</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Primary</p>
+                        <div class="price-row">
+                            <span class="price">$4.99</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 11 -->
+                <div class="worksheet-card reveal delay-1" data-category="kindergarten">
+                    <div class="card-image">
+                        <img src="English workshhet/0ddcfbb5-eba5-4c40-9cd9-a61fc6a0cba9.jpeg" alt="Alphabet Worksheet">
+                        <div class="card-badge bg-language">Language</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Letter Hunting</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Kindergarten</p>
+                        <div class="price-row">
+                            <span class="price">$3.20</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Worksheet 12 -->
+                <div class="worksheet-card reveal delay-2" data-category="primary">
+                    <div class="card-image">
+                        <img src="English workshhet/101217ca-f2a2-4ed2-955b-feb4256fe05e.jpeg" alt="Math Worksheet">
+                        <div class="card-badge bg-math">Math</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Counting Adventure</h3>
+                        <p class="age-group"><i class="fas fa-star"></i> Primary</p>
+                        <div class="price-row">
+                            <span class="price">$4.50</span>
+                            <button class="btn btn-sm btn-primary add-to-cart-btn"><i class="fas fa-shopping-cart"></i>
+                                Add</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-4 reveal delay-3">
+                <a href="#worksheets" class="btn btn-outline-primary btn-large">View All Resources</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Target Audience / Testimonials -->
+    <section id="about" class="audience section-padding">
+        <div class="container">
+            <div class="audience-content reveal">
+                <div class="text-content">
+                    <h2>Made with Love for Homeschool Moms & Teachers ❤️</h2>
+                    <p>We know how much effort goes into planning lessons. Our worksheets are designed to save you time
+                        while providing high-quality, engaging, and colorful educational materials that kids actually
+                        <em>want</em> to do!
+                    </p>
+                    <ul class="benefits-list">
+                        <li><i class="fas fa-check-circle"></i> Ready to print PDFs</li>
+                        <li><i class="fas fa-check-circle"></i> Curriculum aligned topics</li>
+                        <li><i class="fas fa-check-circle"></i> Vibrant and engaging designs</li>
+                        <li><i class="fas fa-check-circle"></i> Instant downloads</li>
+                    </ul>
+                </div>
+                <div class="image-content">
+                    <!-- Placeholder -->
+                    <img src="placeholder_mom.png" alt="Happy mom and teacher" class="rounded-image shadow-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="wave-top">
+            <svg data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120"
+                preserveAspectRatio="none">
+                <path
+                    d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,114.73,193.36,92.83,235.84,77.89,279.79,64.12,321.39,56.44Z"
+                    class="shape-fill"></path>
+            </svg>
+        </div>
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <h3><i class="fas fa-child"></i> Learn & Grow</h3>
+                <p>Bringing joy and color to everyday learning.</p>
+                <div class="social-links">
+                    <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="social-link"><i class="fab fa-pinterest-p"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#worksheets">Shop</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#" id="contact-link">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Join Our Newsletter</h4>
+                <p>Get free weekly worksheets directly in your inbox!</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom text-center">
+            <p>&copy; 2026 Learn & Grow. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
